@@ -1,0 +1,12 @@
+diff --git a/hirekit/deep_agent/harness_profile.py b/hirekit/deep_agent/harness_profile.py
+index 287ac88..5a2f58b 100644
+--- a/hirekit/deep_agent/harness_profile.py
++++ b/hirekit/deep_agent/harness_profile.py
+@@ -37,7 +37,6 @@ def register_recruiter_harness_profile() -> None:
+         system_prompt_suffix="",
+         excluded_tools=frozenset(
+             [
+-                "write_todos",
+                 "task",
+                 "ls",
+                 "read_file",

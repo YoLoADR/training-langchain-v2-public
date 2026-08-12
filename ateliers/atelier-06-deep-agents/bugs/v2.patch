@@ -1,0 +1,13 @@
+diff --git a/hirekit/deep_agent/recruiter_agent.py b/hirekit/deep_agent/recruiter_agent.py
+index 968c61c..83058b6 100644
+--- a/hirekit/deep_agent/recruiter_agent.py
++++ b/hirekit/deep_agent/recruiter_agent.py
+@@ -32,7 +32,7 @@ from hirekit.deep_agent.harness_profile import register_recruiter_harness_profil
+ 
+ AGENT_DIR = Path(__file__).resolve().parent.parent.parent / ".agent"
+ 
+-agents_md_path = AGENT_DIR / "memory" / "recruiter" / "AGENTS.md"
++agents_md_path = AGENT_DIR / "memory" / "AGENTS.md"
+ AGENTS_MD = agents_md_path.read_text(encoding="utf-8") if agents_md_path.exists() else ""
+ 
+ IDENTITY_PROMPT = f"""Tu es HireKit, un assistant IA pour recruteurs.

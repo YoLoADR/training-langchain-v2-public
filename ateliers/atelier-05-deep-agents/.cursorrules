@@ -1,0 +1,14 @@
+# Garde-fou — Atelier 05 Deep Agents
+
+## Scope
+
+Cet atelier couvre : create_deep_agent(), contextSchema, beforeModel middleware,
+SkillsMiddleware natif (progressive disclosure), HarnessProfile, SubAgent (task),
+FilesystemMiddleware, MemoryMiddleware, interrupt_on, SummarizationMiddleware,
+Skills (SKILL.md dynamiques), Memory (AGENTS.md), build_context_prompt(),
+RecruitmentContext (Pydantic).
+
+## Hors scope
+
+Les concepts des autres ateliers ne doivent pas être utilisés ici.
+Voir AI-HireKit-Projet-Fil-Rouge.md section 7 pour le mapping complet.

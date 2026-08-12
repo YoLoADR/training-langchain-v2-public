@@ -1,0 +1,13 @@
+diff --git a/hirekit/deep_agent/recruiter_agent.py b/hirekit/deep_agent/recruiter_agent.py
+index ae1bb0c..74d3731 100644
+--- a/hirekit/deep_agent/recruiter_agent.py
++++ b/hirekit/deep_agent/recruiter_agent.py
+@@ -51,7 +51,7 @@ Tes réponses sont courtes (3 phrases max).
+ # Le main agent peut l'appeler via l'outil `task()` natif de deepagents.
+ SCREENER_SUBAGENT: dict[str, Any] = {
+     "name": "screener",
+-    "description": "Résume un CV en 200 mots maximum pour le screening initial.",
++    "description": "",
+     "system_prompt": (
+         "Tu es un screener de recrutement. Tu reçois un CV et tu le résumes "
+         "en 200 mots maximum, en mettant en avant les compétences clés, "

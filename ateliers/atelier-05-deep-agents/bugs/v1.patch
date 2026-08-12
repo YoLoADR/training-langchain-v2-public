@@ -1,0 +1,13 @@
+diff --git a/hirekit/deep_agent/middleware.py b/hirekit/deep_agent/middleware.py
+index b906520..4d9a32a 100644
+--- a/hirekit/deep_agent/middleware.py
++++ b/hirekit/deep_agent/middleware.py
+@@ -63,7 +63,7 @@ AGENT_DIR = Path(__file__).resolve().parent.parent.parent / ".agent"
+ 
+ def _read_skill(skill_dir: str) -> str:
+     """Lit un fichier SKILL.md depuis .agent/skills/recruiter/<skill_dir>/SKILL.md."""
+-    skill_path = AGENT_DIR / "skills" / "recruiter" / skill_dir / "SKILL.md"
++    skill_path = AGENT_DIR / "skills" / "recruiter" / (skill_dir + ".bak") / "SKILL.md"
+     if not skill_path.exists():
+         return ""
+     return skill_path.read_text(encoding="utf-8")

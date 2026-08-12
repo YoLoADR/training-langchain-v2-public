@@ -1,0 +1,13 @@
+diff --git a/hirekit/llm/prompts.py b/hirekit/llm/prompts.py
+index 3aa2e60..50e588a 100644
+--- a/hirekit/llm/prompts.py
++++ b/hirekit/llm/prompts.py
+@@ -84,7 +84,7 @@ def get_matching_prompt() -> ChatPromptTemplate:
+     Utilisé avec get_match_parser() dans la chaîne LCEL de matching.
+     """
+     return ChatPromptTemplate.from_messages([
+-        ("system", MATCHING_SYSTEM),
++        ("human", MATCHING_SYSTEM),
+         ("human", MATCHING_HUMAN),
+     ])
+ 

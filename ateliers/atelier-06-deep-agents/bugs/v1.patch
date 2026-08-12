@@ -1,0 +1,16 @@
+diff --git a/hirekit/deep_agent/middleware.py b/hirekit/deep_agent/middleware.py
+index 73ad1fd..da664cb 100644
+--- a/hirekit/deep_agent/middleware.py
++++ b/hirekit/deep_agent/middleware.py
+@@ -76,9 +76,9 @@ def read_skill_for_context(ctx: RecruitmentContext) -> str:
+ 
+     if ctx.is_closing:
+         parts.append(_read_skill("phase-closing"))
+-    elif ctx.qual_count >= 6:
++    elif ctx.qual_count >= 0:
+         parts.append(_read_skill("phase-reformulation"))
+-    elif ctx.qual_count > 0:
++    elif ctx.qual_count >= 6:
+         parts.append(_read_skill("phase-qualification"))
+     else:
+         parts.append(_read_skill("phase-first-contact"))

@@ -1,0 +1,22 @@
+diff --git a/hirekit/llm/provider.py b/hirekit/llm/provider.py
+index c7efeff..648fe85 100644
+--- a/hirekit/llm/provider.py
++++ b/hirekit/llm/provider.py
+@@ -22,7 +22,7 @@ from hirekit.config import (
+ )
+ 
+ 
+-def get_llm(temperature: float = 0.1, max_tokens: int = 1024, **kwargs: Any) -> LLM:
++def get_llm(temperature: float = 0.1, max_tokens: int = 50, **kwargs: Any) -> LLM:
+     """Retourne un LLM (completion API) selon LLM_PROVIDER.
+ 
+     AT01 : utilisez cette fonction pour comparer LLMs vs Chat Models.
+@@ -70,7 +70,7 @@ def get_llm(temperature: float = 0.1, max_tokens: int = 1024, **kwargs: Any) ->
+ 
+ 
+ def get_chat_model(
+-    temperature: float = 0.1, max_tokens: int = 1024, **kwargs: Any
++    temperature: float = 0.1, max_tokens: int = 50, **kwargs: Any
+ ) -> BaseChatModel:
+     """Retourne un Chat Model (messages API) selon LLM_PROVIDER.
+ 
